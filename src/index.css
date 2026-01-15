@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: aliceblue;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.post-card {
+  position: relative;
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 40px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap:  10px;
+  margin-bottom: 40px
+}
+
+.pagination button {
+  padding: 8px;
+  border-radius: 50%;
+  background-color: #fff;
+  border:  none
+}
+
+.pagination button.active {
+  background-color: bisque;
+}
+
+.descripition {
+  font-size: 14px;
+  color:rgb(13, 14, 15)
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.close-btn {
+  color: red;
+  position: absolute;
+}
+
+.card{ 
+  width: 50%;
+  background-color: #fff;
+  padding: 20px;
+}
